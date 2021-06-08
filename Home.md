@@ -1,4 +1,4 @@
-   var SettingsRequest = new HttpRequestMessage(HttpMethod.Get, this._authSettings.Value.Authority);
+           var SettingsRequest = new HttpRequestMessage(HttpMethod.Get, this._authSettings.Value.Authority);
             
             // consider to use clientFactory here. 
             var client = new HttpClient();
